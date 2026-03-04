@@ -106,4 +106,4 @@ src/
 ## Автор
 [Volkov-Leonard](https://github.com/Volkov-Leonard)
 
-## [EN](README.md)
+## [EN](https://github.com/Volkov-Leonard/CSVFilesReportPyScript/blob/main/README.md)
