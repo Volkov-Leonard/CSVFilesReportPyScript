@@ -36,6 +36,10 @@ class GetReport:
             case 'average-population':
                 self.name = 'continent'
                 self.value = 'population'
+            # Чтобы добавить отчёт используйте схему закомментированную ниже:
+            # case '<нужное-название-отчёта>':
+            #    self.name = '<название-колонки-названия-страны-или-материка>'
+            #    self.value = '<название-необходимых-данных-для-расчёта>'
             case '':
                 raise Exception(f'Не указан вариант отчёта!') 
             case _:
