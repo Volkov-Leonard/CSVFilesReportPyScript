@@ -1,0 +1,25 @@
+country,year,gdp,gdp_growth,inflation,unemployment,population,continent
+Indonesia,2023,1320,5.0,3.7,5.5,278,Asia
+Indonesia,2022,1280,5.3,4.2,5.8,276,Asia
+Indonesia,2021,1186,3.7,1.6,6.5,274,Asia
+Turkey,2023,1150,3.5,53.9,9.4,86,Asia
+Turkey,2022,1060,5.5,72.3,10.4,85,Asia
+Turkey,2021,819,11.4,19.6,12.0,84,Asia
+Mexico,2023,1790,3.4,5.5,2.9,129,North America
+Mexico,2022,1650,3.9,7.9,3.3,128,North America
+Mexico,2021,1312,4.7,5.7,4.1,127,North America
+Nigeria,2023,375,2.9,24.7,5.0,224,Africa
+Nigeria,2022,395,3.3,18.8,5.3,221,Africa
+Nigeria,2021,401,3.6,17.0,5.6,218,Africa
+Spain,2023,1580,2.5,3.4,12.1,48,Europe
+Spain,2022,1427,5.5,8.4,13.0,48,Europe
+Spain,2021,1397,6.4,2.9,14.8,47,Europe
+South Africa,2023,380,0.6,6.0,32.6,60,Africa
+South Africa,2022,405,1.9,7.0,33.5,60,Africa
+South Africa,2021,419,4.7,4.6,34.3,59,Africa
+Argentina,2023,640,-1.6,121.7,6.3,46,South America
+Argentina,2022,655,5.2,94.8,7.0,46,South America
+Argentina,2021,525,10.7,48.4,8.5,45,South America
+Saudi Arabia,2023,1075,-0.8,2.3,4.9,36,Asia
+Saudi Arabia,2022,1100,7.5,2.5,5.1,36,Asia
+Saudi Arabia,2021,834,3.9,3.1,6.0,35,Asia
