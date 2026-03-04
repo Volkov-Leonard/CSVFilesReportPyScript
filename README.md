@@ -18,7 +18,18 @@ A Python command-line tool for reading csv-files and make tabular report in cons
 * `pytest_cov 7.0.0`
 
 ## Manual Instalation
-``
+```bash
+git clone https://github.com/Volkov-Leonard/CSVFilesReportPyScript.git
+cd CSVFilesReportPyScript
+```
+
+## Instalation requirements for script
+```bash
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
 
 ## :computer: Usage
 
@@ -44,7 +55,7 @@ python script.py --files '.\data\economic1.csv' '.\data\economic2.csv' --report 
 
 #### Output:
 
-```
+```text
 +----+---------------+--------------+
 |    | continent     |   population |
 +====+===============+==============+
@@ -62,24 +73,38 @@ python script.py --files '.\data\economic1.csv' '.\data\economic2.csv' --report 
 
 ## Project Structure
 
-```
+```text
 src/
-│   README.md
-│   script.py
-├───
-├───data
-├───modules
-│   └───__pycache__
-└───tests
-    ├───.pytest_cache
-    │   └───v
-    │       └───cache
-    ├───data
-    └───__pycache__
+├── data/
+│   ├── economic1.csv
+│   └── economic2.csv
+├── modules/
+│   ├── __init__.py
+│   ├── argParser.py
+│   └── readerCSV.py
+├── tests/
+│   ├── data/
+│   │   ├── test.csv
+│   │   ├── test1.csv
+│   │   ├── test2.csv
+│   │   ├── test3.csv
+│   │   ├── test4.xls
+│   │   ├── test5.txt
+│   │   └── test6.py
+│   └── pytest_readerCSV.py
+├── script.py
+├── README.md
+└── requirements.txt
 ```
 
-## Module Descriptions
+## Modules Descriptions
 
-* `argParser.py`: 
-* `readerCSV.py`:
-* `tests\oytest_readerCSV.py`:
+* `argParser.py`: File with parser structure.
+* `readerCSV.py`: File with code for read CSV files and create report table.
+* `pytest_readerCSV.py`: File with testing asserts for `pytest`.
+* `script.py`: File with entry point to the program.
+
+## Author
+[Volkov-Leonard](https://github.com/Volkov-Leonard)
+
+## [RU](.\README-RU.md)
